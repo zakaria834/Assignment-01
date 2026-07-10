@@ -1,27 +1,32 @@
-*{
+* {
   padding: 0;
   margin: 0;
-  font-family: 'Inter', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  font-family: "Inter", "Helvetica Neue", Helvetica, Arial, sans-serif;
 }
-.container{
-   max-width: 1500px;
-   margin: auto;
+.container {
+  max-width: 1500px;
+  margin: auto;
 }
 
-.common-btn{
-    background-color: #2154dd; 
-    color: #ffffff;
-    padding: 12px 30px;
-    border: none;
-    border-radius: 10px;
-    cursor: pointer;
+.common-btn {
+  background-color: #2154dd;
+  color: #ffffff;
+  padding: 12px 30px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+}
+/*hover youtub dekhe sikhsilam tay dilam */
+.common-btn:hover{
+ background: #0c2874;
+
 }
 
 .header-parent {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  margin-top: 15px; 
+  margin-top: 15px;
 }
 nav ul {
   display: flex;
@@ -36,83 +41,243 @@ nav ul a {
   color: #575757;
 }
 
-.hero-parent{
-    margin-top: 15px;
-   background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), 
-                url('./assets/banner.jpg') no-repeat center center/cover;
-   
+.hero-parent {
+  margin-top: 15px;
+  background:
+    linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)),
+    url("./assets/banner.jpg") no-repeat center center/cover;
 }
-.hero-content{
-     height: 800px; 
-    display: flex;
-    flex-direction: column;  
-    justify-content: center; 
-    align-items: center;    
-    text-align: center;      
-    color: #ffffff;          
-    font-family: 'Arial', sans-serif; 
-    padding: 0 20px;
-}
-
-.hero-content h1{
-    font-size: 64px;
-    padding: 30px;
+.hero-content {
+  height: 800px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: #ffffff;
+  font-family: "Arial", sans-serif;
+  padding: 0 20px;
 }
 
-.hero-content p{
-    margin: 0 34%;
-    margin-bottom: 300px;
+.hero-content h1 {
+  font-size: 64px;
+  padding: 30px;
 }
 
-.Speakers-section h1{
-        margin: 40px 40px;
-        text-align: center;
-        font-size: 50px;
+.hero-content p {
+  margin: 0 34%;
+  margin-bottom: 300px;
 }
 
-.Speakers-cards{
+.Speakers-section h1 {
+  margin: 40px 40px;
+  text-align: center;
+  font-size: 50px;
+}
+
+.Speakers-cards {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
   gap: 5px;
   align-items: center;
   margin-top: 20px;
   padding: 30px;
-  
 }
- 
+
 .speaker-card {
-    background: #ffffff;
-    border: 1px solid #e2e8f0; 
-    border-radius: 12px;      
-    padding: 20px;
-    display: flex;
-    flex-direction: column;  
-    text-align: left;          
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  text-align: left;
 }
 
 .speaker-card img {
-    width: 100%;
-    height: auto;
-    border-radius: 8px;       
-    margin-bottom: 15px;
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  margin-bottom: 15px;
 }
 
 .speaker-card span {
-    color: #2154dd;
-    font-size: 12px;
-    font-weight: bold;
-    text-transform: uppercase;
-    margin-bottom: 8px;
+  color: #2154dd;
+  font-size: 12px;
+  font-weight: bold;
+  text-transform: uppercase;
+  margin-bottom: 8px;
 }
 
 .speaker-card h2 {
-    font-size: 20px;
-    color: #0f172a;
-    margin: 0 0 5px 0;
+  font-size: 20px;
+  color: #0f172a;
+  margin: 0 0 5px 0;
 }
 
 .speaker-card p {
-    font-size: 14px;
-    color: #64748b;
-    margin: 0;
+  font-size: 14px;
+  color: #64748b;
+  margin: 0;
+}
+
+/* প্রাইসিং সেকশন হেডার */
+.pricing-section {
+  padding: 60px 20px;
+  font-family: "Arial", sans-serif;
+}
+.pricing-header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+.pricing-header h2 {
+  font-size: 40px;
+  color: #0f172a;
+  margin-bottom: 10px;
+}
+.pricing-header p {
+  color: #64748b;
+  font-size: 16px;
+}
+
+/* grid layout */
+.pricing-cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* common style */
+.pricing-card {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 16px;
+  padding: 40px 30px;
+  display: flex;
+  flex-direction: column;
+}
+
+/* PRO card style */
+.pro-card {
+  background: #0b1322;
+  color: #ffffff;
+  border: none;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+/* cards text  */
+.card-type {
+  font-size: 12px;
+  font-weight: bold;
+  color: #64748b;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+.pro-card .card-type {
+  color: #3b82f6;
+}
+
+.price {
+  font-size: 48px;
+  margin: 15px 0 0 0;
+  color: #0f172a;
+}
+.pro-card .price {
+  color: #ffffff;
+}
+
+.price-sub {
+  font-size: 14px;
+  color: #64748b;
+  margin-bottom: 20px;
+}
+.pro-card .price-sub {
+  color: #94a3b8;
+}
+
+hr {
+  border: 0;
+  border-top: 1px solid #e2e8f0;
+  width: 100%;
+  margin-bottom: 25px;
+}
+.pro-card hr {
+  border-top: 1px solid #1e293b;
+}
+
+/* list items*/
+.pricing-card ul {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 40px 0;
+  flex-grow: 1;
+}
+.pricing-card ul li {
+  font-size: 14px;
+  color: #334155;
+  margin-bottom: 15px;
+  position: relative;
+  padding-left: 20px;
+}
+.pro-card ul li {
+  color: #cbd5e1;
+}
+
+/* custom bulets */
+.pricing-card ul li::before {
+  content: "•";
+  color: #2563eb;
+  font-weight: bold;
+  display: inline-block;
+  width: 20px;
+  margin-left: -20px;
+  font-size: 18px;
+  vertical-align: middle;
+}
+
+/* button styles*/
+.pricing-card button {
+  width: 100%;
+  padding: 12px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+/* Standard button outline */
+.btn-outline {
+  background: transparent;
+  border: 1px solid #2563eb;
+  color: #2563eb;
+}
+.btn-outline:hover {
+  background: #2563eb;
+  color: #ffffff;
+}
+
+/* Pro button solid*/
+.btn-solid {
+  background: #2563eb;
+  border: none;
+  color: #ffffff;
+}
+/*hover youtub dekhe sikhsilam tay dilam */
+.btn-solid:hover {
+  background: #002ca7;
+}
+
+/* Team btn dark-style */
+.btn-dark {
+  background: transparent;
+  border: 1px solid #0f172a;
+  color: #0f172a;
+}
+/*hiver sundor lage tay nije theke dilam*/
+.btn-dark:hover {
+  background: #0f172a;
+  color: #ffffff;
 }
