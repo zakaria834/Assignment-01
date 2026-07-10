@@ -1,6 +1,7 @@
 *{
   padding: 0;
   margin: 0;
+  font-family: 'Inter', 'Helvetica Neue', Helvetica, Arial, sans-serif;
 }
 .container{
    max-width: 1500px;
@@ -44,9 +45,9 @@ nav ul a {
 .hero-content{
      height: 800px; 
     display: flex;
-    flex-direction: column;  /* ভেতরের উপাদানগুলো ওপর-নিচ করার জন্য */
-    justify-content: center; /* ভার্টিকালি সেন্টারে নেওয়ার জন্য */
-    align-items: center;     /* হরাইজন্টালি সেন্টারে নেওয়ার জন্য */
+    flex-direction: column;  
+    justify-content: center; 
+    align-items: center;    
     text-align: center;      
     color: #ffffff;          
     font-family: 'Arial', sans-serif; 
@@ -63,4 +64,55 @@ nav ul a {
     margin-bottom: 300px;
 }
 
-.
+.Speakers-section h1{
+        margin: 40px 40px;
+        text-align: center;
+        font-size: 50px;
+}
+
+.Speakers-cards{
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 5px;
+  align-items: center;
+  margin-top: 20px;
+  padding: 30px;
+  
+}
+ 
+.speaker-card {
+    background: #ffffff;
+    border: 1px solid #e2e8f0; 
+    border-radius: 12px;      
+    padding: 20px;
+    display: flex;
+    flex-direction: column;  
+    text-align: left;          
+}
+
+.speaker-card img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;       
+    margin-bottom: 15px;
+}
+
+.speaker-card span {
+    color: #2154dd;
+    font-size: 12px;
+    font-weight: bold;
+    text-transform: uppercase;
+    margin-bottom: 8px;
+}
+
+.speaker-card h2 {
+    font-size: 20px;
+    color: #0f172a;
+    margin: 0 0 5px 0;
+}
+
+.speaker-card p {
+    font-size: 14px;
+    color: #64748b;
+    margin: 0;
+}
