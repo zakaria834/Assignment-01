@@ -17,9 +17,8 @@
   cursor: pointer;
 }
 /*hover youtub dekhe sikhsilam tay dilam */
-.common-btn:hover{
- background: #0c2874;
-
+.common-btn:hover {
+  background: #0c2874;
 }
 
 .header-parent {
@@ -280,4 +279,218 @@ hr {
 .btn-dark:hover {
   background: #0f172a;
   color: #ffffff;
+}
+
+/* ==========================================
+   AI Generated Schedule Section Styles
+   ========================================== */
+.schedule-section {
+    padding: 80px 20px;
+    background-color: #f8fafc; /* হালকা ও চোখকে আরামদায়ক ব্যাকগ্রাউন্ড */
+    font-family: 'Arial', sans-serif;
+}
+
+.schedule-header {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.schedule-header h2 {
+    font-size: 36px;
+    color: #0f172a;
+    margin-bottom: 10px;
+}
+
+.schedule-header p {
+    color: #64748b;
+    font-size: 16px;
+}
+
+/* টাইমলাইন লেআউট */
+.schedule-timeline {
+    max-width: 800px;
+    margin: 0 auto;
+    position: relative;
+    border-left: 2px dashed #cbd5e1; /* মাঝখানের ড্যাশবোর্ড লাইন */
+    padding-left: 30px;
+}
+
+.timeline-item {
+    position: relative;
+    margin-bottom: 40px;
+}
+
+/* টাইমলাইনের গোল ডট */
+.timeline-item::before {
+    content: "";
+    position: absolute;
+    left: -41px;
+    top: 5px;
+    width: 20px;
+    height: 20px;
+    background: #2563eb;
+    border: 4px solid #ffffff;
+    border-radius: 50%;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.time-badge {
+    display: inline-block;
+    background: #e2e8f0;
+    color: #334155;
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.timeline-content {
+    background: #ffffff;
+    padding: 24px;
+    border-radius: 12px;
+    border: 1px solid #e2e8f0;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+}
+
+.timeline-content h3 {
+    font-size: 20px;
+    color: #0f172a;
+    margin: 0 0 8px 0;
+}
+
+.speaker-by {
+    font-size: 14px;
+    color: #2563eb;
+    margin-bottom: 12px;
+}
+
+.session-desc {
+    font-size: 14px;
+    color: #475569;
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+/* ট্র্যাক ট্যাগসমূহ */
+.track-tag {
+    font-size: 11px;
+    font-weight: bold;
+    padding: 4px 10px;
+    border-radius: 6px;
+    text-transform: uppercase;
+}
+
+/* ==========================================
+   FAQ Section Styles
+   ========================================== */
+.faq-section {
+    padding: 80px 20px;
+    background-color: #ffffff;
+    font-family: 'Arial', sans-serif;
+}
+
+.faq-header {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.faq-header h2 {
+    font-size: 36px;
+    color: #0f172a;
+    margin-bottom: 10px;
+}
+
+.faq-header p {
+    color: #64748b;
+    font-size: 16px;
+}
+
+.faq-container {
+    max-width: 750px;
+    margin: 0 auto;
+}
+
+/* প্রতিটি প্রশ্নের বক্স */
+.faq-item {
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    overflow: hidden;
+    background: #f8fafc; /* হালকা ব্যাকগ্রাউন্ড */
+    transition: 0.3s ease;
+}
+
+.faq-item:hover {
+    border-color: #2563eb; /* হোভার করলে বর্ডার নীল হবে */
+}
+
+/* প্রশ্নের অংশ */
+.faq-question {
+    padding: 20px 24px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    cursor: pointer;
+}
+
+.faq-question h3 {
+    font-size: 16px;
+    color: #0f172a;
+    margin: 0;
+    font-weight: 600;
+}
+
+.faq-icon {
+    font-size: 20px;
+    color: #64748b;
+    font-weight: bold;
+    transition: transform 0.3s ease;
+}
+
+/* উত্তরের অংশ */
+.faq-answer {
+    padding: 0 24px 20px 24px;
+    color: #475569;
+    font-size: 14px;
+    line-height: 1.6;
+    /* আপনি যদি জাভাস্ক্রিপ্ট ছাড়া ডিফল্টভাবে উত্তর দেখাতে চান, তবে নিচের লাইনগুলো এভাবেই থাকবে */
+}
+
+.faq-answer p {
+    margin: 0;
+}
+
+
+.ai-tag { background: #fee2e2; color: #ef4444; }
+.devops-tag { background: #dbeafe; color: #2563eb; }
+.frontend-tag { background: #fef3c7; color: #d97706; }
+
+/* 
+   Footer Styles (ফিগমা অনুযায়ী ডার্ক থিম) */
+.site-footer {
+    background-color: #0b1322; /* ফিগমার ডার্ক ব্যাকগ্রাউন্ড কালার */
+    color: #94a3b8;
+    padding: 30px 20px;
+    font-family: 'Arial', sans-serif;
+    font-size: 14px;
+}
+
+.footer-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between; /* দুই পাশে লেখা ও লিংক নেওয়ার জন্য */
+    align-items: center;
+}
+
+.footer-links a {
+    color: #94a3b8;
+    text-decoration: none;
+    margin-left: 20px;
+    transition: color 0.3s;
+}
+
+.footer-links a:hover {
+    color: #ffffff; /* হোভার করলে সাদা হবে */
 }
